@@ -1,0 +1,6 @@
+# Real Wi-Fi credentials — never commit these
+wifi.json
+
+__pycache__/
+*.pyc
+*.mpy
